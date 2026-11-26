@@ -177,7 +177,7 @@ Errors look like `{ "message": "...", "errors": { "value": "..." } }`, using sta
 
 ## Screenshots
 
-Screenshots are in [`docs/screenshots/`](docs/screenshots/).
+Screenshots are in [`docs/screenshots/`](docs/screenshots/). A 2-minute demo video is at [`docs/screenshots/sweety-demo.webm`](docs/screenshots/sweety-demo.webm) (download it and open it in Chrome or VLC).
 
 ## Notes
 

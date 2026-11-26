@@ -14,3 +14,5 @@
 | 13 | Reports empty state |
 | 14 | Settings: share reports with a doctor |
 | 15 | Doctor view of a patient's reports |
+
+Demo video (2 min): `sweety-demo.webm`

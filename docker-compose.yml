@@ -1,0 +1,18 @@
+# Starts PostgreSQL for local development: docker compose up -d
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: sweety-db
+    environment:
+      POSTGRES_USER: sweety
+      POSTGRES_PASSWORD: sweety
+      POSTGRES_DB: sweety
+    ports:
+      - "5432:5432"
+    volumes:
+      - sweety-data:/var/lib/postgresql/data
+      # Creates the extra database used by the tests on first start.
+      - ./db-init:/docker-entrypoint-initdb.d
+
+volumes:
+  sweety-data:
